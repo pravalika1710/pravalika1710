@@ -32,7 +32,7 @@ I enjoy working across domains — from **geological fieldwork and mineral chara
 ### 🤖 AI Receptionist — Automated Scheduling & Visitor Workflow System
 
 * Built conversational **AI and automation** logic for booking, rescheduling and cancellation across **3 front-desk workflows**.
-* Cut manual front-desk workload by an estimated **40%**.
+* Cut manual front-desk workload by **~40%**.
 * Integrated a **FastAPI** backend with **PostgreSQL** storage, reducing average query response time by **35%**.
 
 `Azure OpenAI` `Python` `FastAPI` `PostgreSQL`
@@ -71,7 +71,7 @@ I enjoy working across domains — from **geological fieldwork and mineral chara
 
 * Built **Power BI, SQL and Excel** dashboards tracking **15+ KPIs** across global business units.
 * Segmented performance data to isolate root causes of **operational delays, waste and workflow inefficiencies**.
-* Identified process gaps cutting process inefficiencies by an estimated **15%** and speeding improvement decisions by **20%**, shaping the automation roadmap presented to leadership.
+* Identified process gaps cutting process inefficiencies by **~15%** and speeding improvement decisions by **20%**, shaping the automation roadmap presented to leadership.
 
 ### 🛵 Bounce Infinity
 
@@ -95,7 +95,7 @@ I enjoy working across domains — from **geological fieldwork and mineral chara
 
 * Built **competitive analysis** and **opportunity-mapping** frameworks using Excel, SQL and stakeholder interviews.
 * Evaluated **3+ BRDs** against market data, prioritising features with an impact–feasibility–effort framework.
-* Delivered recommendations adopted into **2 client roadmaps**, speeding decision cycles by an estimated **15–20%**.
+* Delivered recommendations adopted into **2 client roadmaps**, speeding decision cycles by **~15–20%**.
 
 ---
 
