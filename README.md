@@ -19,6 +19,25 @@ I enjoy working across domains — from **geological fieldwork and mineral chara
 
 ---
 
+## 📌 Featured Projects
+
+### 🗺️ [GeoProspect AI](https://github.com/pravalika1710/geoprospect-ai) — Mineral-Exploration Data & AI Copilot
+
+* Joins **GSI stream-sediment geochemistry, Bhukosh structures and USGS deposit records** into one warehouse.
+* Flags geochemical anomalies and ranks exploration targets with a **spatially validated XGBoost** model.
+* Lets geologists ask questions in plain English on an **interactive map** through an LLM agent with read-only spatial tools.
+
+`Python` `GeoPandas` `DuckDB / PostGIS` `dbt` `scikit-learn` `XGBoost` `LLM agents` `Streamlit` `Docker`
+
+### 🤖 AI Receptionist — Automated Scheduling & Visitor Workflow System
+
+* Built conversational **AI and automation** logic for booking, rescheduling and cancellation across **3 front-desk workflows**.
+* Automated appointment workflows end-to-end, cutting front-desk handling time by **~30%**.
+
+`Azure OpenAI` `Python`
+
+---
+
 ## 💼 Experience
 
 ### 🔬 Sponsored Research & Industrial Consultancy — IIT Kharagpur
@@ -44,6 +63,38 @@ I enjoy working across domains — from **geological fieldwork and mineral chara
 * Supported business development through market outreach, customer engagement and strategic growth initiatives.
 * Analyzed customer and market requirements to identify opportunities for acquisition and engagement.
 * Collaborated with cross-functional teams to support business strategy and customer relationships.
+
+### ⚙️ Eaton
+
+**Business Operations & Strategy Intern | Remote** | Jan 2026 – Feb 2026
+
+* Built **Power BI, SQL and Excel** dashboards tracking **15+ KPIs** across global business units.
+* Segmented performance data to isolate root causes of **operational delays, waste and workflow inefficiencies**.
+* Identified process gaps enabling **~12% efficiency gains** and shaped the automation roadmap presented to leadership.
+
+### 🛵 Bounce Infinity
+
+**APM Intern – Product Analytics | Bengaluru** | May 2025 – Jun 2025
+
+* Tracked **20+ metrics** across app, scooter and battery swapping for the **E1+** to diagnose usage friction.
+* Turned customer feedback into **PRDs in Notion**, mapping **15+ functional requirements** for the **E1X**.
+* Identified **8+ improvement areas** across B2C and B2B product lines.
+
+### 🧠 InfiHeal
+
+**Product Analyst Intern – AI & User Insights | Remote** | Nov 2024 – Jan 2025
+
+* Scraped **15K+** Reddit comments with BeautifulSoup and Selenium into **8** mental-wellness themes for Healo, a 24/7 AI wellness app.
+* Classified user concerns with **TF-IDF + Logistic Regression** at **87.2% F1**, surfacing **20+** recurring pain points.
+* Built **Power BI** dashboards tracking **10+ KPIs**, defining **5 priority areas** that guided Healo's ML team.
+
+### 📊 MRCube Solutions
+
+**Product Strategy Intern | Bengaluru** | May 2024 – Jun 2024
+
+* Built **competitive analysis** and **opportunity-mapping** frameworks using Excel, SQL and stakeholder interviews.
+* Evaluated **3+ BRDs** against market data, prioritising features with an impact–feasibility–effort framework.
+* Delivered recommendations adopted into **2 client roadmaps**, speeding decision cycles by an estimated **15–20%**.
 
 ---
 
@@ -75,6 +126,18 @@ I enjoy working across domains — from **geological fieldwork and mineral chara
 * Developed scalable business models for **Regen GO, Regen Connect and Regen Alliance**, targeting underserved EV market segments.
 * Designed **3 scalable business models** addressing opportunities in the underserved EV ecosystem.
 
+### 🥈 Silver — Supply Chain Innovation Challenge | Open IIT
+
+**PM Gati Shakti | 2024**
+
+* Built a **4-sector AI/IoT** automation plan projected to cut logistics costs by **60%**.
+
+### 🥈 Silver — Data Analytics Inter-Hall Championship | IIT Kharagpur
+
+**2024**
+
+* Analysed **10,000+** records to map regional social-care risk factors.
+
 ---
 
 ## 🧭 Geological Field & Training Experience
@@ -99,6 +162,13 @@ I enjoy working across domains — from **geological fieldwork and mineral chara
 
 ## 👥 Leadership
 
+### Secretary — Social & Cultural
+
+**Sister Nivedita Hall of Residence, IIT Kharagpur | Jul 2024 – Apr 2025**
+
+* Led SNVH's participation in **18** Social & Cultural GC events against **20+** halls.
+* Secured multiple **GC Gold Medals** by managing engagement, team formation and practice schedules.
+
 ### Junior Coordinator — Outreach
 
 **SPIC MACAY | Technology Students' Gymkhana, IIT Kharagpur**
@@ -122,6 +192,10 @@ I enjoy working across domains — from **geological fieldwork and mineral chara
 ### Programming & Development
 
 `Python` `Dart` `JavaScript` `HTML` `CSS` `Flutter` `React.js` `Firebase` `Git` `C` `C++`
+
+### Data Engineering & ML
+
+`dbt` `DuckDB` `MySQL` `scikit-learn` `XGBoost` `GeoPandas` `Streamlit` `Power BI` `Docker`
 
 ### Other Tools
 
