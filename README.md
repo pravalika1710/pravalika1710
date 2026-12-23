@@ -32,9 +32,10 @@ I enjoy working across domains — from **geological fieldwork and mineral chara
 ### 🤖 AI Receptionist — Automated Scheduling & Visitor Workflow System
 
 * Built conversational **AI and automation** logic for booking, rescheduling and cancellation across **3 front-desk workflows**.
-* Automated appointment workflows end-to-end, cutting front-desk handling time by **~30%**.
+* Cut manual front-desk workload by an estimated **40%**.
+* Integrated a **FastAPI** backend with **PostgreSQL** storage, reducing average query response time by **35%**.
 
-`Azure OpenAI` `Python`
+`Azure OpenAI` `Python` `FastAPI` `PostgreSQL`
 
 ---
 
@@ -70,11 +71,11 @@ I enjoy working across domains — from **geological fieldwork and mineral chara
 
 * Built **Power BI, SQL and Excel** dashboards tracking **15+ KPIs** across global business units.
 * Segmented performance data to isolate root causes of **operational delays, waste and workflow inefficiencies**.
-* Identified process gaps enabling **~12% efficiency gains** and shaped the automation roadmap presented to leadership.
+* Identified process gaps cutting process inefficiencies by an estimated **15%** and speeding improvement decisions by **20%**, shaping the automation roadmap presented to leadership.
 
 ### 🛵 Bounce Infinity
 
-**APM Intern – Product Analytics | Bengaluru** | May 2025 – Jun 2025
+**APM Intern – Product Analytics | Bengaluru** | May 2024 – Jun 2024
 
 * Tracked **20+ metrics** across app, scooter and battery swapping for the **E1+** to diagnose usage friction.
 * Turned customer feedback into **PRDs in Notion**, mapping **15+ functional requirements** for the **E1X**.
@@ -100,12 +101,12 @@ I enjoy working across domains — from **geological fieldwork and mineral chara
 
 ## 🚀 Entrepreneurship
 
-### Co-Founder — Sign
+### Co-Founder — [Signe](https://signe.in)
 
 **Personalized Clothing Brand | Sep 2025 – Present**
 
-* Co-founded and scaled **Sign**, generating **5L+ revenue in 6 months** through business strategy, sales, marketing and operations.
-* Delivered **2,600+ orders** while managing sourcing, customization, production, inventory and fulfillment.
+* Co-founded and scaled **Signe**, generating **INR 9L+ revenue in 6 months** through business strategy, sales, marketing and operations.
+* Delivered **3,200+ orders** while managing sourcing, customization, production, inventory and fulfillment.
 * Built and launched the **e-commerce platform**, partnering with **5+ college events** to drive acquisition, visibility, growth and profit.
 
 ---
